@@ -18,8 +18,11 @@ Kypler gerði textann, safnaði myndum, breytti fontinum á textanum og hjálpa�
 Wikipedia
 
 https://en.wikipedia.org/wiki/Grand_Theft_Auto_V
+
 https://en.wikipedia.org/wiki/Grand_Theft_Auto
+
 https://en.wikipedia.org/wiki/Rockstar_Games
+
 https://en.wikipedia.org/wiki/Rockstar_North
 
 
